@@ -1,0 +1,8 @@
+{
+  "name": "study-hall-save",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "SAVES", "class_name": "Saves" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Saves"] }]
+}
